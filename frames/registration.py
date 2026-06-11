@@ -687,7 +687,7 @@ class RegistrationFrame(ctk.CTkFrame):
             self.date_entry.delete(0, 'end')
             self.date_entry.insert(0, draft.get("date") or get_today_shamsi())
             for item in rows:
-                self.add_row(item.get("transaction_type", "???? ??????"), save_draft=False)
+                self.add_row(item.get("transaction_type", "فروش ویترین"), save_draft=False)
                 row = self.rows[-1]
                 row.customer_var.set(item.get("customer", ""))
                 row.description_var.set(item.get("description", ""))
