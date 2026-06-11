@@ -1,0 +1,6 @@
+customtkinter
+jdatetime
+arabic-reshaper
+python-bidi
+openpyxl
+reportlab
